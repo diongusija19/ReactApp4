@@ -1,0 +1,60 @@
+:root {
+  font-family: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  color: #1f2937;
+  background: linear-gradient(180deg, #f9fafb 0%, #eef2ff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.vote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.vote-card,
+.summary {
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.vote-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.vote-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 0.5rem 0.7rem;
+  color: white;
+  cursor: pointer;
+}
+
+.vote-button--up {
+  background: #2563eb;
+}
+
+.vote-button--down {
+  background: #ea580c;
+}
+
+.vote-button--reset {
+  background: #7c3aed;
+  margin-top: 0.5rem;
+}
