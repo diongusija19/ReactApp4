@@ -16,6 +16,7 @@ export function VoteProvider({ children }: PropsWithChildren) {
   const [items, dispatch] = useReducer(voteReducer, seedItems);
 
   const value = useMemo(() => {
+    // Derive summary data once per state update to avoid repeated calculations in consumers.
     const totalVotes = items.reduce((sum, item) => sum + item.votes, 0);
     const topItem = [...items].sort((a, b) => b.votes - a.votes)[0] ?? null;
 
